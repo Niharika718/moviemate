@@ -1,0 +1,33 @@
+.trending-container {
+  padding: 40px;
+  color: white;
+}
+
+.trending-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.trending-card {
+  background: #1c1c1c;
+  padding: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.trending-card:hover {
+  transform: scale(1.05);
+}
+
+.trending-card img {
+  width: 100%;
+  border-radius: 8px;
+}
+
+.trending-card h4 {
+  font-size: 14px;
+  margin-top: 10px;
+}

@@ -1,0 +1,69 @@
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+  gap: 20px;
+  margin-top: 30px;
+}
+
+.movie-card {
+  width: 100%;
+  cursor: pointer;
+  background: var(--card-bg);
+  border-radius:10px;
+  overflow:hidden;
+}
+
+.movie-card img {
+  width: 100%;
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+
+.movie-card img:hover {
+  transform: scale(1.05);
+}
+
+/* HOME CONTAINER */
+
+.home-container{
+  padding:30px;
+  margin-top:80px;   /* space for fixed navbar */
+}
+
+body.light .home-container{
+  color:black;
+}
+
+body.dark .home-container{
+  color:white;
+}
+
+/* WELCOME */
+
+.welcome-wrapper{
+  display:flex;
+  justify-content:center;
+  align-items:center;
+  margin-top:10px;
+}
+
+/* USERNAME */
+
+.username{
+  color:#d6b326;
+  font-weight:600;
+}
+
+/* ANIMATION */
+
+@keyframes fadeUp{
+  from{
+    opacity:0;
+    transform:translateY(30px);
+  }
+
+  to{
+    opacity:1;
+    transform:translateY(0);
+  }
+}

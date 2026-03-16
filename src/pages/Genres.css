@@ -1,0 +1,53 @@
+.genres-container{
+  padding:40px;
+  color:white;
+  text-align:center;
+}
+
+.genres-title{
+  font-size:30px;
+  margin-bottom:20px;
+}
+
+.genres-grid{
+  display:flex;
+  justify-content:center;
+  gap:20px;
+  flex-wrap:wrap;
+  margin-bottom:40px;
+}
+
+.genre-card{
+  background:#1c1c1c;
+  padding:15px 30px;
+  border-radius:8px;
+  cursor:pointer;
+  font-size:18px;
+  transition:0.3s;
+}
+
+.genre-card:hover{
+  background:#ff3d00;
+}
+
+.movies-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(180px,1fr));
+  gap:20px;
+}
+
+.movie-card{
+  background: var(--card-bg);
+  padding:10px;
+  border-radius:8px;
+}
+
+.movie-poster{
+  width:100%;
+  border-radius:6px;
+}
+
+.movie-title{
+  margin-top:10px;
+  font-size:14px;
+}

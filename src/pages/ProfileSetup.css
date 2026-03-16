@@ -1,0 +1,62 @@
+/* Page background */
+body{
+background:#0f172a;
+font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Main container */
+.profile-container{
+width:350px;
+margin:80px auto;
+background:#1e293b;
+padding:30px;
+border-radius:12px;
+display:flex;
+flex-direction:column;
+gap:15px;
+box-shadow:0 10px 25px rgba(0,0,0,0.4);
+color:white;
+text-align:center;
+}
+
+/* Heading */
+.profile-container h2{
+margin-bottom:10px;
+font-size:24px;
+}
+
+/* Inputs */
+.profile-container input,
+.profile-container select{
+padding:10px;
+border:none;
+border-radius:6px;
+outline:none;
+font-size:14px;
+}
+
+/* File input */
+.profile-container input[type="file"]{
+background:#334155;
+color:white;
+padding:8px;
+}
+
+/* Button */
+.profile-container button{
+margin-top:10px;
+padding:10px;
+border:none;
+border-radius:6px;
+background:#3b82f6;
+color:white;
+font-size:16px;
+cursor:pointer;
+transition:0.3s;
+}
+
+/* Hover effect */
+.profile-container button:hover{
+background:#2563eb;
+transform:scale(1.03);
+}

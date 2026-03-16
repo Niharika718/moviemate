@@ -1,0 +1,38 @@
+.toprated-container{
+  padding:40px;
+  color:white;
+}
+
+.toprated-title{
+  font-size:30px;
+  margin-bottom:30px;
+  text-align:center;
+}
+
+.movies-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fill,minmax(180px,1fr));
+  gap:20px;
+}
+
+.movie-card{
+  background:#1c1c1c;
+  padding:10px;
+  border-radius:8px;
+  text-align:center;
+}
+
+.movie-card img{
+  width:100%;
+  border-radius:6px;
+}
+
+.movie-title{
+  margin-top:10px;
+  font-size:14px;
+}
+
+.movie-rating{
+  color:gold;
+  margin-top:5px;
+}

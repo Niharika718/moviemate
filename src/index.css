@@ -1,0 +1,41 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* BODY */
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: Arial, sans-serif;
+  transition: background 0.3s ease, color 0.3s ease;
+  padding-top: 70px;
+}
+
+/* LINKS */
+
+a {
+  text-decoration: none;
+  font-weight: 500;
+}
+
+/* BUTTON */
+
+button {
+  border-radius: 6px;
+  border: none;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+/* HEADINGS */
+
+h1 {
+  font-size: 2.5rem;
+}
